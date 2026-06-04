@@ -1,0 +1,197 @@
+{
+  "pages": [
+    {
+      "path": "pages/user/home",
+      "style": { "navigationBarTitleText": "猫爪守护", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/scan",
+      "style": { "navigationBarTitleText": "扫码购粮", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/order",
+      "style": { "navigationBarTitleText": "我的订单", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/coupon",
+      "style": { "navigationBarTitleText": "优惠券·公益积分", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/mine",
+      "style": { "navigationBarTitleText": "个人中心", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/role-select/index",
+      "style": { "navigationBarTitleText": "猫爪守护" }
+    },
+    {
+      "path": "pages/login/index",
+      "style": { "navigationBarTitleText": "登录" }
+    },
+    {
+      "path": "pages/user/order-detail",
+      "style": { "navigationBarTitleText": "订单详情", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/pay",
+      "style": { "navigationBarTitleText": "确认支付", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/station",
+      "style": { "navigationBarTitleText": "附近站点", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/cat-register",
+      "style": { "navigationBarTitleText": "猫咪信息登记", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/donate",
+      "style": { "navigationBarTitleText": "公益募捐", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/camera",
+      "style": { "navigationBarTitleText": "实时查看", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/user/checkin",
+      "style": { "navigationBarTitleText": "公益打卡", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/hospital/home",
+      "style": { "navigationBarTitleText": "医护工作台", "navigationBarBackgroundColor": "#07C160", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/hospital/cat-box",
+      "style": { "navigationBarTitleText": "猫箱管理", "navigationBarBackgroundColor": "#07C160", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/hospital/sterilization-list",
+      "style": { "navigationBarTitleText": "绝育记录", "navigationBarBackgroundColor": "#07C160", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/hospital/sterilization-edit",
+      "style": { "navigationBarTitleText": "编辑记录", "navigationBarBackgroundColor": "#07C160", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/hospital/hospital-consult",
+      "style": { "navigationBarTitleText": "在线咨询", "navigationBarBackgroundColor": "#07C160", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/hospital/cat-info",
+      "style": { "navigationBarTitleText": "猫咪信息", "navigationBarBackgroundColor": "#07C160", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/hospital/ai-alert",
+      "style": { "navigationBarTitleText": "AI健康识别", "navigationBarBackgroundColor": "#07C160", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/rider/home",
+      "style": { "navigationBarTitleText": "骑手工作台", "navigationBarBackgroundColor": "#FF6B00", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/rider/delivery-list",
+      "style": { "navigationBarTitleText": "补货任务", "navigationBarBackgroundColor": "#FF6B00", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/rider/delivery-detail",
+      "style": { "navigationBarTitleText": "任务详情", "navigationBarBackgroundColor": "#FF6B00", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/rider/patrol",
+      "style": { "navigationBarTitleText": "巡检记录", "navigationBarBackgroundColor": "#FF6B00", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/home",
+      "style": { "navigationBarTitleText": "管理后台", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/users",
+      "style": { "navigationBarTitleText": "用户管理", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/orders",
+      "style": { "navigationBarTitleText": "订单管理", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/stations",
+      "style": { "navigationBarTitleText": "站点管理", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/coupons",
+      "style": { "navigationBarTitleText": "优惠券管理", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/funds",
+      "style": { "navigationBarTitleText": "资金透明", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/rider-tasks",
+      "style": { "navigationBarTitleText": "骑手任务", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/ai-monitor",
+      "style": { "navigationBarTitleText": "AI监控", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/admin/statistics",
+      "style": { "navigationBarTitleText": "数据统计", "navigationBarBackgroundColor": "#409EFF", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/about/index",
+      "style": { "navigationBarTitleText": "关于猫爪守护", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/privacy/index",
+      "style": { "navigationBarTitleText": "隐私政策", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    },
+    {
+      "path": "pages/terms/index",
+      "style": { "navigationBarTitleText": "服务条款", "navigationBarBackgroundColor": "#FFD100", "navigationBarTextStyle": "white" }
+    }
+  ],
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#FFD100",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/user/home",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/user/scan",
+        "text": "扫码",
+        "iconPath": "static/tab/scan.png",
+        "selectedIconPath": "static/tab/scan-active.png"
+      },
+      {
+        "pagePath": "pages/user/order",
+        "text": "订单",
+        "iconPath": "static/tab/order.png",
+        "selectedIconPath": "static/tab/order-active.png"
+      },
+      {
+        "pagePath": "pages/user/coupon",
+        "text": "优惠券",
+        "iconPath": "static/tab/coupon.png",
+        "selectedIconPath": "static/tab/coupon-active.png"
+      },
+      {
+        "pagePath": "pages/user/mine",
+        "text": "我的",
+        "iconPath": "static/tab/mine.png",
+        "selectedIconPath": "static/tab/mine-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "猫爪守护",
+    "navigationBarBackgroundColor": "#FFD100",
+    "backgroundColor": "#F5F5F5",
+    "backgroundTextStyle": "dark"
+  }
+}

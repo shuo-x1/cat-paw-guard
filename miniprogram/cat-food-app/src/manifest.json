@@ -1,0 +1,20 @@
+{
+  "name": "猫爪守护",
+  "appid": "",
+  "description": "猫爪守护 - 低成本流浪猫便利救助站平台 | 美团AI Hackathon",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "cloud": false,
+    "lazyCodeLoading": "requiredComponents"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "管理后台", "enablePullDownRefresh": true }
+    },
+    {
+      "path": "pages/users/list",
+      "style": { "navigationBarTitleText": "用户管理", "enablePullDownRefresh": true }
+    },
+    {
+      "path": "pages/orders/list",
+      "style": { "navigationBarTitleText": "订单管理", "enablePullDownRefresh": true }
+    },
+    {
+      "path": "pages/stations/list",
+      "style": { "navigationBarTitleText": "站点管理", "enablePullDownRefresh": true }
+    },
+    {
+      "path": "pages/coupons/list",
+      "style": { "navigationBarTitleText": "优惠券管理", "enablePullDownRefresh": true }
+    },
+    {
+      "path": "pages/coupons/edit",
+      "style": { "navigationBarTitleText": "编辑优惠券" }
+    },
+    {
+      "path": "pages/statistics/index",
+      "style": { "navigationBarTitleText": "数据统计" }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": { "navigationBarTitleText": "系统设置" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "猫粮站点管理端",
+    "navigationBarBackgroundColor": "#409EFF",
+    "backgroundColor": "#F5F5F5",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#409EFF",
+    "borderStyle": "black",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png",
+        "text": "概览"
+      },
+      {
+        "pagePath": "pages/statistics/index",
+        "iconPath": "static/tab/stats.png",
+        "selectedIconPath": "static/tab/stats-active.png",
+        "text": "统计"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "iconPath": "static/tab/setting.png",
+        "selectedIconPath": "static/tab/setting-active.png",
+        "text": "设置"
+      }
+    ]
+  }
+}

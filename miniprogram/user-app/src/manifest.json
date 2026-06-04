@@ -1,0 +1,32 @@
+{
+  "name": "美团猫粮站点",
+  "appid": "",
+  "description": "美团猫粮站点平台 - 扫码购买猫粮，关爱流浪猫",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true,
+      "cloud": true
+    },
+    "usingComponents": true,
+    "cloudfunctionRoot": "cloudfunctions/",
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于查找附近的猫粮站点"
+      },
+      "scope.camera": {
+        "desc": "用于扫描猫粮站点二维码"
+      }
+    },
+    "requiredPrivateInfos": [
+      "getLocation",
+      "chooseLocation"
+    ]
+  }
+}

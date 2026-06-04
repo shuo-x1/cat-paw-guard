@@ -1,0 +1,20 @@
+{
+  "name": "猫粮站点管理端",
+  "appid": "",
+  "description": "美团猫粮站点平台 - 管理端",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true,
+      "cloud": true
+    },
+    "usingComponents": true,
+    "cloudfunctionRoot": "cloudfunctions/"
+  }
+}
